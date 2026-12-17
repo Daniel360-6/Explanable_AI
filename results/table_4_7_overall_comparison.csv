@@ -1,0 +1,9 @@
+Evaluation criterion,Conventional file-based,Blockchain-based
+Tampering detection rate (%),100.0,100.0
+False acceptance rate (%),0.0,0.0
+False rejection rate (%),0.0,0.0
+Average verification time (ms),0.4946,7.5129
+Median verification time (ms),0.4542,6.5244
+Hash generation time (ms),0.163,0.163
+Additional registration overhead (mean ms per hash),Not applicable,122.478
+Gas consumption (mean gas per registration),Not applicable,90938.4

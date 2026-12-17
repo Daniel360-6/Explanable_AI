@@ -1,0 +1,4 @@
+Check,Passed
+Overwrite of an existing record ID is rejected,True
+Stored hash unchanged after the overwrite attempt,True
+Lookup of an unregistered record ID is rejected,True

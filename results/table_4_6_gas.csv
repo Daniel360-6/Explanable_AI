@@ -1,0 +1,6 @@
+Operation,Gas consumed
+Smart contract deployment,411762
+Registration of first explanation hash,90929
+Registration of additional explanation hashes (mean),90938.6
+Registration of additional explanation hashes (min / max),90917 / 90941
+Average hash-registration gas (all registrations),90938.4

@@ -1,0 +1,4 @@
+Step,mean_ms,median_ms
+Load record + calculate hash (both methods),0.2396,0.2165
+Retrieve reference from file,0.0416,0.0388
+Retrieve reference from blockchain (read call),6.5747,6.1542

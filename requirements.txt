@@ -1,0 +1,9 @@
+numpy
+pandas
+scikit-learn
+shap
+matplotlib
+ucimlrepo
+web3[tester]
+py-solc-x
+jupyter

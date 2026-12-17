@@ -1,0 +1,6 @@
+Evaluation metric,Experimental result
+Accuracy,0.765
+Precision (class 2),0.7097
+Recall (class 2),0.3667
+F1-score (class 2),0.4835
+Balanced accuracy,0.6512

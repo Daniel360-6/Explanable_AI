@@ -1,0 +1,5 @@
+Measurement,Conventional file-based,Blockchain-based
+Number of unchanged records tested,50,50
+Number correctly accepted,50,50
+Number incorrectly rejected,0,0
+False rejection rate (%),0.0,0.0

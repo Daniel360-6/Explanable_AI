@@ -1,0 +1,7 @@
+Measurement,Conventional file-based,Blockchain-based
+Average verification time (ms),0.4946,7.5129
+Median verification time (ms),0.4542,6.5244
+Minimum verification time (ms),0.3772,6.0682
+Maximum verification time (ms),8.7206,60.3731
+Standard deviation (ms),0.2764,4.6092
+Number of timed verifications,1500,1500

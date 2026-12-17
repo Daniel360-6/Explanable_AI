@@ -1,0 +1,6 @@
+Measurement,Result
+Number of test records available,200
+Number of explanations generated,50
+Number of explanation records successfully saved,50
+Average explanation generation time (ms),43.263
+Explanation format,JSON

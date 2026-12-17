@@ -1,0 +1,6 @@
+Measurement,Value
+"Blockchain registration time per hash, mean (ms)",122.478
+"Blockchain registration time per hash, median (ms)",83.026
+"Blockchain registration time, all hashes (ms)",6123.903
+Contract deployment time (ms),87.043
+"File reference creation, all hashes (ms)",2.174

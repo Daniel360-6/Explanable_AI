@@ -1,0 +1,11 @@
+tamper_type,method,tested,detected,missed,detection_rate_pct,false_acceptance_rate_pct
+change_shap_value,Conventional file-based,50,50,0,100.0,0.0
+change_shap_value,Blockchain-based,50,50,0,100.0,0.0
+tiny_change,Conventional file-based,50,50,0,100.0,0.0
+tiny_change,Blockchain-based,50,50,0,100.0,0.0
+remove_shap_value,Conventional file-based,50,50,0,100.0,0.0
+remove_shap_value,Blockchain-based,50,50,0,100.0,0.0
+change_prediction,Conventional file-based,50,50,0,100.0,0.0
+change_prediction,Blockchain-based,50,50,0,100.0,0.0
+ALL TYPES,Blockchain-based,200,200,0,100.0,0.0
+ALL TYPES,Conventional file-based,200,200,0,100.0,0.0
